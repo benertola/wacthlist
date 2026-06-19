@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Watchlist</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Watchlist</h1>
+    <div class="add-bar">
+      <input id="title-input" type="text" placeholder="Add a movie or show…" autocomplete="off">
+      <button id="add-btn">Add</button>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title">My List</h2>
+      <ul id="list-main" class="drop-zone" data-section="main"></ul>
+      <p class="empty-msg" data-section="main">No titles yet. Add one above.</p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title favorites-title">Favorites</h2>
+      <ul id="list-favorites" class="drop-zone" data-section="favorites"></ul>
+      <p class="empty-msg" data-section="favorites">Drag titles here to mark as favourite.</p>
+    </div>
+
+    <div class="section">
+      <h2 class="section-title disliked-title">Disliked</h2>
+      <ul id="list-disliked" class="drop-zone" data-section="disliked"></ul>
+      <p class="empty-msg" data-section="disliked">Drag titles here to mark as disliked.</p>
+    </div>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>
